@@ -1,0 +1,138 @@
+/*
+File: style.css
+GUI Assignment: Using the jQuery Plugin/UI with Your Dynamic Table - HW4
+Jacob Knowlton, UMass Lowell Computer Science, jacob_knowlton@student.uml.edu
+June 15, 2026
+Styles form, sliders, tables, tabs.
+Source:
+https://jquery.com/
+*/
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 30px;
+  background-color: #f5f5f5;
+}
+
+h1 {
+  color: red;
+  letter-spacing: 3px;
+}
+
+/* Main tab */
+#tabs {
+  max-width: 95%;
+}
+
+/* Form style */
+form {
+  background-color: white;
+  padding: 15px;
+  border: 1px solid #cccccc;
+  width: 400px;
+  margin-bottom: 25px;
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+}
+
+.tableInput {
+  width: 95%;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+/* Slider style */
+.slider {
+  width: 95%;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+/* Validation style */
+span.error {
+  color: red;
+  display: block;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.badInput {
+  border: 2px solid red;
+}
+
+button {
+  margin-top: 15px;
+  padding: 6px 12px;
+}
+
+/* Live table */
+#liveTableArea {
+  margin-bottom: 30px;
+}
+
+/* Tab delete */
+#tabManager {
+  background-color: white;
+  border: 1px solid #cccccc;
+  padding: 15px;
+  width: 500px;
+  margin-top: 25px;
+}
+
+.tabChoice {
+  display: block;
+  margin: 8px 0;
+}
+
+.tabChoice input {
+  width: auto;
+}
+
+#deleteMessage {
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Scrollable table */
+.tableBox {
+  max-width: 100%;
+  max-height: 500px;
+  overflow: auto;
+  border: 1px solid #333333;
+  background-color: white;
+  margin-bottom: 15px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #333333;
+  padding: 8px;
+  text-align: center;
+  min-width: 45px;
+}
+
+th {
+  background-color: black;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+.rowHeader {
+  background-color: black;
+  color: white;
+  position: sticky;
+  left: 0;
+}
+
+td:nth-child(even) {
+  background-color: #eeeeee;
+}
